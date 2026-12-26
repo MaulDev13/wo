@@ -15,7 +15,7 @@
 
     function setActive(button) {
 
-        if (!button) return;
+        if (!button || button.hasAttribute("data-theme-toggle")) return;
 
         clearActive();
 
@@ -30,7 +30,7 @@
 
         const button = event.target.closest(".nav-btn");
 
-        if (!button) return;
+        if (!button || button.hasAttribute("data-theme-toggle")) return;
 
         setActive(button);
     });

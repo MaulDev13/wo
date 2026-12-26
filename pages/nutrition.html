@@ -14,52 +14,51 @@
       </div>
     </div>
 
-    <div class="button-group">
+    <div class="accordion" data-accordion data-accordion-scroll>
 
-      <!-- Makronutrien -->
-      <button class="button button--primary"
-        hx-get="/pages/contents/nutrition/macronutrients.html"
-        hx-target="#macronutrients"
-        hx-trigger="click once"
-        hx-swap="innerHTML"
-        onclick="toggleProject(this, 'macronutrients')">
-          <span>Maktronutrien</span>
-          <span class="arrow">▼</span>
-      </button>
+      <div class="accordion__item card">
+        <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="macronutrients" data-accordion-trigger
+          hx-get="/pages/contents/nutrition/macronutrients.html"
+          hx-target="#macronutrients-body"
+          hx-trigger="click once"
+          hx-swap="innerHTML">
+          Makronutrien <span class="accordion__icon" aria-hidden="true"></span>
+        </button>
+        <div id="macronutrients" class="accordion__panel">
+          <div class="accordion__body" id="macronutrients-body"></div>
+        </div>
+      </div>
 
-      <!-- Mikronutrien -->
-      <button class="button button--primary"
-        hx-get="/pages/contents/nutrition/micronutrients.html"
-        hx-target="#micronutrients"
-        hx-trigger="click once"
-        hx-swap="innerHTML"
-        onclick="toggleProject(this, 'micronutrients')">
-          <span>Miktronutrien</span>
-          <span class="arrow">▼</span>
-      </button>
+      <div class="accordion__item card">
+        <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="micronutrients" data-accordion-trigger
+          hx-get="/pages/contents/nutrition/micronutrients.html"
+          hx-target="#micronutrients-body"
+          hx-trigger="click once"
+          hx-swap="innerHTML">
+          Mikronutrien <span class="accordion__icon" aria-hidden="true"></span>
+        </button>
+        <div id="micronutrients" class="accordion__panel">
+          <div class="accordion__body" id="micronutrients-body"></div>
+        </div>
+      </div>
 
-      <!-- Tabel Kandungan Nutrisi per Makanan -->
-      <button class="button button--primary"
-        hx-get="/pages/contents/nutrition/nutrition-list.html"
-        hx-target="#nutrition-list"
-        hx-trigger="click once"
-        hx-swap="innerHTML"
-        onclick="toggleProject(this, 'nutrition-list')">
-          <span>Daftar Nutrisi</span>
-          <span class="arrow">▼</span>
-      </button>
+      <div class="accordion__item card">
+        <button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="nutrition-list" data-accordion-trigger
+          hx-get="/pages/contents/nutrition/nutrition-list.html"
+          hx-target="#nutrition-list-body"
+          hx-trigger="click once"
+          hx-swap="innerHTML">
+          Daftar Nutrisi <span class="accordion__icon" aria-hidden="true"></span>
+        </button>
+        <div id="nutrition-list" class="accordion__panel">
+          <div class="accordion__body" id="nutrition-list-body"></div>
+        </div>
+      </div>
 
-      <div id="macronutrients" class="project-content hidden"></div>
-      <div id="micronutrients" class="project-content hidden"></div>
-      <div id="nutrition-list" class="project-content hidden"></div>
-
-    <!-- button group -->
     </div>
      
     
 
   </div>
-
-  <script src="../js/features/toggle-ui.js"></script>
 
 </section>
