@@ -11,10 +11,20 @@
     <link rel="icon" type="image/png" sizes="16x16" href="assets/favicon-16x16.png">
 
     <!-- <meta name="api-base" content="https://simple-go-production.up.railway.app"> -->
+
+    <!-- Shared UI (https://github.com/MaulDev13/shared-ui), vendored locally -->
+    <!-- 1. Pre-paint theme, before the stylesheet to avoid a flash of the wrong theme -->
+    <script>try{var t=localStorage.getItem("shared-ui-theme");if(t==="light"||t==="dark")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+    <!-- 2. Styles -->
+    <link rel="stylesheet" href="vendor/shared-ui/shared-ui.min.css">
+    <!-- 3. Site-specific styles -->
     <link rel="stylesheet" href="css/style.css">
 
     <!-- HTMX -->
     <script src="https://unpkg.com/htmx.org@1.9.12"></script>
+
+    <!-- Shared UI behavior -->
+    <script src="vendor/shared-ui/shared-ui.js" defer></script>
 </head>
 
 <body>

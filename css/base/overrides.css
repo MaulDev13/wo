@@ -1,0 +1,63 @@
+/* =========================================================
+   SITE-SPECIFIC ADDITIONS ON TOP OF SHARED-UI
+   Everything else (tokens, base, typography, card, button,
+   tag, table, navbar, link, avatar, utilities) comes from
+   /vendor/shared-ui/shared-ui.min.css
+   ========================================================= */
+
+/* Keep cards from overflowing their container */
+.card {
+	min-width: 0;
+	overflow: hidden;
+}
+
+/* Wrapper still used by some pages around .table */
+.table-wrapper {
+	width: 100%;
+	overflow-x: auto;
+	overflow-y: hidden;
+	margin-block: var(--space-lg);
+	border: 1px solid var(--border);
+	border-radius: var(--radius-lg);
+	box-shadow: var(--shadow-sm);
+	scrollbar-gutter: stable;
+	-webkit-overflow-scrolling: touch;
+}
+
+.table-wrapper .table {
+	margin-block: 0;
+}
+
+/* Toggle arrow used by project items */
+.arrow {
+	margin-left: auto;
+}
+
+/* Blockquote (not provided by shared-ui) */
+blockquote {
+	margin: var(--space-lg) 0;
+	padding: var(--space-md) var(--space-lg);
+	background: var(--surface-soft);
+	border-left: 4px solid var(--primary);
+	border-radius: 0 var(--radius-md) var(--radius-md) 0;
+	color: var(--text-body);
+	font-size: var(--text-sm);
+	line-height: 1.8;
+	position: relative;
+}
+
+blockquote::before {
+	content: "\201C";
+	position: absolute;
+	left: var(--space-md);
+	top: -0.25rem;
+	font-size: 3rem;
+	font-weight: var(--font-bold);
+	color: var(--primary-soft);
+	line-height: 1;
+	pointer-events: none;
+}
+
+blockquote > *:first-child { margin-top: 0; }
+blockquote > *:last-child { margin-bottom: 0; }
+blockquote strong { color: var(--text-title); }
