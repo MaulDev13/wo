@@ -1,19 +1,10 @@
-@import "./base/tokens.css";
-@import "./base/base.css";
-@import "./base/typography.css";
+/* Tokens, base, typography, utilities and components come from shared-ui
+   (/vendor/shared-ui/shared-ui.min.css, loaded in index.html before this file). */
 
-@import "./base/utilities.css";
+@import "./base/overrides.css";
 
-@import "./components/navbar.css";
 @import "./components/footer.css";
-@import "./components/button.css";
-@import "./components/link.css";
-@import "./components/tags.css";
-@import "./components/card.css";
 @import "./components/project.css";
-@import "./components/table.css";
-
-@import "./components/avatar.css";
 
 @import "./pages/cv.css";
 @import "./pages/skill-tree.css";
